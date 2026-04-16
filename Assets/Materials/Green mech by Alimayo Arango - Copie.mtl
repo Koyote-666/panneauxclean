@@ -1,0 +1,143 @@
+# Blender MTL File: 'Green Mech rigged_with pilot_mayver3.blend'
+# Material Count: 13
+
+newmtl Material
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.026476 0.026476 0.026476
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd E:\2018 LittleGuyCgi assets\3D assets\rigged\green mech rigged textures\barrelsao.png
+map_Bump -bm 0.060773 E:\\2018 LittleGuyCgi assets\\3D assets\\rigged\\green mech rigged textures\\barrelsao.png
+
+newmtl Material.001
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.064166 0.603732 0.640000
+Ks 0.500000 0.500000 0.500000
+Ke 0.024062 0.226399 0.240000
+Ni 1.000000
+d 0.661692
+illum 2
+
+newmtl Material.002
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.640000 0.640000 0.640000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+
+newmtl Material.003
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.066815 0.066815 0.066815
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+
+newmtl Material.004
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.640000 0.640000 0.640000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd E:\2018 LittleGuyCgi assets\3D assets\rigged\green mech rigged textures\ao.png
+
+newmtl Material.004_NONE
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.640000 0.640000 0.640000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+
+newmtl Material.005
+Ns 445.238113
+Ka 1.000000 1.000000 1.000000
+Kd 0.071012 0.186409 0.075466
+Ks 0.303483 0.303483 0.303483
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Bump -bm 0.447514 E:\\2018 LittleGuyCgi assets\\3D assets\\rigged\\green mech rigged textures\\ao.png
+
+newmtl Material.005_ao_2
+Ns 445.238113
+Ka 1.000000 1.000000 1.000000
+Kd 0.071012 0.186409 0.075466
+Ks 0.303483 0.303483 0.303483
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd E:\2018 LittleGuyCgi assets\3D assets\rigged\green mech rigged textures\ao 2.png
+map_Bump -bm 0.447514 E:\\2018 LittleGuyCgi assets\\3D assets\\rigged\\green mech rigged textures\\ao.png
+
+newmtl Material.005_uv
+Ns 445.238113
+Ka 1.000000 1.000000 1.000000
+Kd 0.071012 0.186409 0.075466
+Ks 0.303483 0.303483 0.303483
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd E:\2018 LittleGuyCgi assets\3D assets\rigged\green mech rigged textures\ao.png
+map_Bump -bm 0.447514 E:\\2018 LittleGuyCgi assets\\3D assets\\rigged\\green mech rigged textures\\ao.png
+
+newmtl Material.006
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.640000 0.640000 0.640000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+
+newmtl Material.007
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.640000 0.640000 0.640000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd E:\2018 LittleGuyCgi assets\3D assets\rigged\green mech rigged textures\ao.png
+
+newmtl Material.007_NONE
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.640000 0.640000 0.640000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+
+newmtl Material_uv
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.026476 0.026476 0.026476
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd E:\2018 LittleGuyCgi assets\3D assets\rigged\green mech rigged textures\ao.png
+map_Bump -bm 0.060773 E:\\2018 LittleGuyCgi assets\\3D assets\\rigged\\green mech rigged textures\\barrelsao.png
